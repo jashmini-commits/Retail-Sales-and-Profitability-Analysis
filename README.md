@@ -111,5 +111,6 @@ Vivek468, [Superstore Dataset Final – Kaggle](https://www.kaggle.com/datasets/
 **Teeda Jashmini**  
 BBM (Hons.) – Marketing | XIM University, Bhubaneswar
 
-[LinkedIn](linkedin.com/in/teedajashmini) | [jashmini2006@gmail.com](mailto:jashmini2006@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/teedajashmini) | [jashmini2006@gmail.com](mailto:jashmini2006@gmail.com)
+
 
